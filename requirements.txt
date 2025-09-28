@@ -1,0 +1,4 @@
+Libraries installed:
+
+1) adventurelib
+2) colored
